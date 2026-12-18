@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "apkUrl": "https://guelma-dev.github.io/xb/wajabati.apk",
   "size": 1737402,
-  "sha256": "6f72ac86ec97764963d1a2d8c573abbb1100e46b0e9bf8961ee902f5235f3aa9",
+  "sha256": "2e0225cd3cd646dc95491511e1791e47517b203b77716d421834099f9b6f9908",
   "mandatory": false,
   "notes": "تحديث لإصلاح بعض المشاكل"
 }
